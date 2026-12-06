@@ -1,5 +1,10 @@
 ﻿
+using System.Diagnostics;
 using AoC_2026.Problems;
 
-var input = File.ReadAllLines("Day03.txt");
-Console.WriteLine($"Solution: {new Day03().Solve(input)}");
+var stopwatch = new Stopwatch();
+stopwatch.Start();
+var input = File.ReadAllLines("Day04.txt");
+Console.WriteLine($"Solution: {Day04.Solve(input)}");
+stopwatch.Stop();
+Console.WriteLine($"Time elapsed: {stopwatch.ElapsedMilliseconds} ms");
